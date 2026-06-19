@@ -1,0 +1,7 @@
+-Projeto de Controle de Versões
+Responsável: Melissa Karen
+Curso:Programador FullStack
+Cronograma:
+-Levantamento de requisitos
+-Desenvolvimento
+-Testes
